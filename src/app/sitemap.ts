@@ -22,7 +22,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     "/reviews",
     "/enquire",
     "/derbyshire-wedding-film",
-    "/staffordshire-wedding",
+    "/staffordshire-wedding-videographer",
     "/nottinghamshire-wedding",
     "/west-mill-wedding-videographer",
     "/guide",

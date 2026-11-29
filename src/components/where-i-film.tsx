@@ -10,7 +10,7 @@ type County = {
 const counties: County[] = [
   {
     heading: "Wedding videographer, Staffordshire",
-    href: "/staffordshire-wedding/",
+    href: "/staffordshire-wedding-videographer/",
     linkLabel: "Staffordshire wedding videography",
     body: "Wedding videography in Staffordshire from £2,000, including 10 hours of full-day coverage, drone footage and your ceremony and speeches in full. Based in Denstone, so the whole county sits inside the 50 miles of travel included in the price. Venues filmed at include Hanbury Wedding Barns, Foxtail Barns and The Ashes Barns.",
   },

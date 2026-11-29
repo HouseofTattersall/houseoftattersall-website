@@ -327,7 +327,7 @@ Six venues, six very different days, one person filming all of them.
 
 That is the part I would point at if you are comparing videographers. Not the kit list. Whether the person turning up has stood in a room like yours before and knows where to be when it happens.
 
-If you are getting married at any of these venues, or anywhere across [Derbyshire](/derbyshire-wedding-film/), [Staffordshire](/staffordshire-wedding/) or [Nottinghamshire](/nottinghamshire-wedding/) in 2027 or 2028, send me your date. I take a maximum of 15 weddings a year and the summer Saturdays go first.
+If you are getting married at any of these venues, or anywhere across [Derbyshire](/derbyshire-wedding-film/), [Staffordshire](/staffordshire-wedding-videographer/) or [Nottinghamshire](/nottinghamshire-wedding/) in 2027 or 2028, send me your date. I take a maximum of 15 weddings a year and the summer Saturdays go first.
 
 !cta[Check your date](/enquire/)
 `,
@@ -460,7 +460,7 @@ The extended feature film is still available on the Core package as an optional 
 
 The cap is the bit worth paying attention to if you are reading this while planning. Fifteen weddings is not many, and the summer Saturdays go first.
 
-If you are getting married in [Derbyshire](/derbyshire-wedding-film/), [Staffordshire](/staffordshire-wedding/) or [Nottinghamshire](/nottinghamshire-wedding/) in 2027 or 2028, send me your date and I will tell you honestly whether it is free. If your budget does not stretch to either package, say so when you enquire. I would rather have that conversation than not hear from you.
+If you are getting married in [Derbyshire](/derbyshire-wedding-film/), [Staffordshire](/staffordshire-wedding-videographer/) or [Nottinghamshire](/nottinghamshire-wedding/) in 2027 or 2028, send me your date and I will tell you honestly whether it is free. If your budget does not stretch to either package, say so when you enquire. I would rather have that conversation than not hear from you.
 
 !cta[Check your date](/enquire/)
 `,
@@ -811,7 +811,7 @@ So judge the films first. Watch full films rather than 30 second Instagram cuts,
 
 Your teaser is expected back within 6 to 9 weeks, even in the busiest part of the season, with everything else following within a week of that. You will get an email with your gallery link, and from that moment it is yours to watch, download and share for the next decade.
 
-If you would like to talk about your own film, whether you're getting married in [Derbyshire](/derbyshire-wedding-film/), [Staffordshire](/staffordshire-wedding/), [Nottinghamshire](/nottinghamshire-wedding/) or further afield, I would love to hear about your day. The Core package is £2,000 and includes your ceremony and speeches in full, with a Complete Story package at £2,800 that adds a second videographer and five films, or £2,550 for those same five films with just me, and the full breakdown is on the [Investment](/investment/) page.
+If you would like to talk about your own film, whether you're getting married in [Derbyshire](/derbyshire-wedding-film/), [Staffordshire](/staffordshire-wedding-videographer/), [Nottinghamshire](/nottinghamshire-wedding/) or further afield, I would love to hear about your day. The Core package is £2,000 and includes your ceremony and speeches in full, with a Complete Story package at £2,800 that adds a second videographer and five films, or £2,550 for those same five films with just me, and the full breakdown is on the [Investment](/investment/) page.
 
 !cta[Enquire about your film](/enquire/)
 `,
@@ -1169,7 +1169,9 @@ If you're planning a wedding in the UK; Derbyshire, Staffordshire, or Nottingham
     body: `
 House of Tattersall is a top rated wedding videographer in Derbyshire and Staffordshire, placed in the UK top 20 for two years running at The Wedding Industry Awards, and named East Midlands Winner and Videographer of the Year in 2025.
 
-Based in Denstone on the Staffordshire and Derbyshire border, filming cinematic, documentary-shot wedding films across Derbyshire, Staffordshire and Nottinghamshire. The Core package is £2,000 and includes full-day coverage, your ceremony and speeches in full, and the first 50 miles of travel, which covers all of both counties.
+Based in Denstone on the Staffordshire and Derbyshire border, filming cinematic, documentary-shot wedding films across Derbyshire, Staffordshire and Nottinghamshire.
+
+House of Tattersall's Core wedding videography package is £2,000, which includes 10 hours of full-day coverage, a 10+ minute cinematic feature film, and both your ceremony and speeches in full. The Complete Story is £2,800 with a second videographer, or £2,550 with one. The first 50 miles of travel are included, which covers all of Derbyshire and Staffordshire.
 
 ## House of Tattersall (at the time 'Andy Tatt Media') Recognised Among Top 20 Wedding Videographers in the UK for Second Year Running
 
@@ -1245,5 +1247,132 @@ If you are looking for a wedding videographer in Derbyshire, Staffordshire or th
 
 To check availability and request a full investment guide, get in touch to start the conversation about your wedding film.
 `,
+  },
+  /*
+   * ANDY: your "why I changed the packages" section goes in this post.
+   * Paste it into `body` directly after the paragraph ending "...rather than
+   * being added to it.", as:
+   *
+   *   ## Why the packages changed
+   *
+   *   <your words here>
+   *
+   * Nothing else needs moving. The post reads fine without it, so it is safe
+   * to publish as it stands and add your section later.
+   */
+  {
+    slug: "which-wedding-film-package",
+    title: "Which Wedding Film Package Is Right For You",
+    category: "Guides",
+    date: "29 November 2026",
+    banner: "/images/banner-investment.jpg",
+    excerpt:
+      "Core is £2,000, The Complete Story is £2,800, and the same five films with one videographer are £2,550. Here is who each one is actually for, including the couples I would talk out of the bigger one.",
+    seoTitle: "Which Wedding Film Package Is Right For You | 2027 Pricing",
+    seoDescription:
+      "Wedding videography packages from £2,000 in Staffordshire and Derbyshire. Core, The Complete Story, and who each package actually suits.",
+    body: `
+There are three ways to book me, and the difference between them is not really about money. It is about how much of your day there is to catch, and how much of it you want to be able to sit and watch afterwards.
+
+Here is the short version, then the long one.
+
+- **Core, £2,000.** Three films: a 10+ minute cinematic feature film, your ceremony in full, your speeches in full.
+- **The Complete Story, £2,800.** Five films, with a second videographer alongside me all day.
+- **The Complete Story with one videographer, £2,550.** The same five films, filmed by me on my own.
+
+All three include a pre-wedding consultation, 10 hours of coverage, drone footage where your venue allows it, the first 50 miles of travel, and an expected 6 to 9 week turnaround. A £200 deposit secures your date and comes out of the price rather than being added to it.
+
+## Who Core is for
+
+Core is the right choice more often than you would think, and I would rather say that out loud than quietly point everyone at the expensive one.
+
+It suits you if your wedding is on the slightly smaller side, if everything is happening under one roof or at a church and then a single venue, and if what you want is a lovely set of essential memories rather than every possible angle of them.
+
+The thing people underestimate about Core is the feature film. At 10+ minutes it is not a highlights reel. It is long enough to carry the story of the day properly: the morning, the ceremony, the speeches, the first dance, with room for the moments in between that make it feel like yours rather than like a template. Add your ceremony and your speeches in full as films in their own right, and you have the three things couples actually rewatch.
+
+What you are giving up is the second pair of eyes, and the shorter cuts. If neither of those matters much to you, Core is not a compromise. It is just the right package.
+
+## Who The Complete Story is for
+
+The Complete Story gives you five films: a 60 second social media trailer, a 4 to 6 minute highlight film, a 14 to 18 minute feature film, and your ceremony and speeches in full. At £2,800 it adds a second videographer with me throughout the day.
+
+It suits you if you want to cherish the longer moments. More of the vows. More of the readings. More of the speeches. If you would rather the film built a story around those speaking moments than sampled them, this is the one.
+
+There are three tests worth checking against your own day, because they are the situations where one camera genuinely cannot be in two places.
+
+**You are getting ready in separate places.** If you both want following from the start of the day and you are not in the same building, one camera has to choose. Two does not.
+
+**More than 100 day guests.** If capturing as many of your guests as possible matters to you, a second filmmaker is what makes that realistic in a full room.
+
+**A packed schedule.** I have to set up for the speeches and pack down the ceremony rig, and those are windows where things get missed. On Core I also need about 20 minutes in the ceremony room before you, so a late first look can slip past me.
+
+If none of those three describe your day, you probably do not need two cameras, and I will tell you so when we talk.
+
+## Who the £2,550 version is for
+
+This one exists because of a conversation I kept having.
+
+Some couples want everything in The Complete Story except the second videographer. They want the longer feature film, they want the highlight film, they want something short enough to put on Instagram. But their wedding is small enough, or simple enough in its layout, that a second filmmaker would not actually catch much that I would miss on my own.
+
+For those couples, The Complete Story with just me filming is £2,550. Same five films, same coverage, same turnaround. You keep the £250 and I still bring you everything except the second pair of hands.
+
+If your day genuinely needs two of us, I will say so. If it does not, I would rather you booked this and spent the difference on something else.
+
+## The optional extras
+
+Everything below can be bought on its own alongside Core, and most of it is already in The Complete Story.
+
+- **Social media trailer, 60 seconds, £195.** Built for your phone and for sharing. Can be added up to one week after your wedding.
+- **Highlight film, 4 to 6 minutes, £495.** A shorter cut alongside your feature film. Can be added up to one week after your wedding.
+- **Second videographer, £450.** Has to be booked before the wedding, because I need to hold someone else's date too. This is the one extra you cannot decide on later.
+- **Home movie, £400.** Every usable clip from my main camera in one long film. Unpolished, and some couples love having absolutely everything. Can be added up to 12 months after your wedding.
+- **Vintage camera footage, free.** Soft, grainy, handheld footage cut in among the clean 4K. Free on the day, just ask.
+
+Those deadlines matter more than the prices. The trailer and the highlight film can wait until you have seen your feature film and decided you want more. The second videographer cannot, because by then the date has gone.
+
+## When I would tell you to spend less
+
+A few honest cases, because a pricing page that only ever points upwards is not worth reading.
+
+If your wedding is forty people in one room and done by nine o'clock, you do not need two videographers. You might not need five films either.
+
+If you are choosing between a second videographer and a photographer you actually love, pick the photographer. I work alongside photographers every week and a good one makes my job easier.
+
+And if the gap between Core and The Complete Story is the thing keeping you awake, book Core. You can add the trailer and the highlight film for a week after the wedding, once you have seen what the day actually looked like. That is deliberately how the deadlines are set.
+
+## What happens next
+
+Send me your date and your venue and I will tell you honestly whether it is free. I take a maximum of 15 weddings a year, every one filmed personally, which is what keeps the turnaround in weeks rather than months.
+
+If your budget does not stretch to any of this, say so when you enquire. I would rather have that conversation than not hear from you.
+
+!cta[Check your date](/enquire/)
+`,
+    faqs: [
+      {
+        q: "How much does a wedding videographer cost in Staffordshire and Derbyshire?",
+        a: "House of Tattersall's Core package is £2,000 and gives you three films: a 10+ minute cinematic feature film, your ceremony in full and your speeches in full. The Complete Story is £2,800 and gives you five films with a second videographer throughout the day, or £2,550 for the same five films with one videographer. All include a pre-wedding consultation, 10 hours of full-day coverage, drone footage where the venue allows, and the first 50 miles of travel, which covers all of Staffordshire and Derbyshire.",
+      },
+      {
+        q: "What is the difference between Core and The Complete Story?",
+        a: "Core is £2,000 and produces three films, built around a 10+ minute cinematic feature film plus your ceremony and speeches in full. The Complete Story is £2,800 and produces five, adding a 60 second social media trailer and a 4 to 6 minute highlight film and taking the feature film to 14 to 18 minutes, with a second videographer filming alongside Andy all day. Bought separately as extras on top of Core those come to £3,140, so the package saves £340.",
+      },
+      {
+        q: "Can I book The Complete Story without a second videographer?",
+        a: "Yes. The Complete Story with one videographer is £2,550. You get the same five films, the same 10 hours of coverage and the same turnaround, filmed by Andy on his own. It suits smaller weddings, and weddings where everything happens in one place, where a second filmmaker would not catch much that one would miss.",
+      },
+      {
+        q: "Which wedding film package should we choose?",
+        a: "Choose Core if your wedding is on the smaller side, everything happens in one or two places, and you want the essential films done properly. Choose The Complete Story if you are getting ready in separate places, you have more than 100 day guests, or your schedule is packed, because those are the three situations where one camera physically cannot be in two places at once.",
+      },
+      {
+        q: "Can I add films after the wedding?",
+        a: "Some of them. The social media trailer at £195 and the highlight film at £495 can be added up to one week after your wedding, and the home movie at £400 up to 12 months after. A second videographer at £450 has to be booked before the wedding, because another filmmaker's date has to be held.",
+      },
+      {
+        q: "How much is the deposit?",
+        a: "£200 secures your date, and it comes out of the package price rather than being added to it. The remaining balance is due six weeks before the wedding, with automatic reminders sent alongside your questionnaire.",
+      },
+    ],
   },
 ];

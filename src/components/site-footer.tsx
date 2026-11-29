@@ -27,7 +27,7 @@ export function SiteFooter() {
           <Link href="/derbyshire-wedding-film/" className="hover:text-[var(--khaki)]">
             Derbyshire Wedding Videographer
           </Link>
-          <Link href="/staffordshire-wedding/" className="hover:text-[var(--khaki)]">
+          <Link href="/staffordshire-wedding-videographer/" className="hover:text-[var(--khaki)]">
             Staffordshire Wedding Videographer
           </Link>
           <Link href="/nottinghamshire-wedding/" className="hover:text-[var(--khaki)]">

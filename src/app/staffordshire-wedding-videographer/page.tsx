@@ -17,7 +17,7 @@ export const metadata: Metadata = pageMeta({
     "Staffordshire Wedding Videographer | Cinematic Films",
   description:
     "Cinematic wedding videography across Staffordshire, including Hanbury Barns, Foxtail Barns and The Ashes. From £2,000, travel included.",
-  path: "/staffordshire-wedding/",
+  path: "/staffordshire-wedding-videographer/",
   image: "/images/banner-staffordshire.jpg",
 });
 
@@ -101,7 +101,7 @@ const faqs = [
 export default function StaffordshirePage() {
   return (
     <>
-      <BreadcrumbSchema trail={[{ name: "Staffordshire Wedding Films", path: "/staffordshire-wedding/" }]} />
+      <BreadcrumbSchema trail={[{ name: "Staffordshire Wedding Films", path: "/staffordshire-wedding-videographer/" }]} />
       <PageBanner
         title="Staffordshire Wedding Videographer"
         eyebrow="Cinematic wedding films across the county"
@@ -111,7 +111,7 @@ export default function StaffordshirePage() {
       <div className="mx-auto max-w-3xl px-6 py-24">
 
       <p className="text-lg leading-relaxed text-[var(--ink-muted)]">
-        House of Tattersall provides cinematic wedding videography in Staffordshire from £2,000, including 10 hours of full-day coverage, drone footage and your ceremony and speeches in full. House of Tattersall is a wedding videographer in Staffordshire, based in Denstone and filming cinematic wedding films across the whole county. The first 50 miles of travel are included in the price, which covers the whole of Staffordshire, from Hanbury Wedding Barns and Foxtail Barns to The Ashes Barns. I take a maximum of 15 weddings a year.
+        House of Tattersall provides cinematic, documentary-style wedding videography across Staffordshire from £2,000, including 10 hours of full-day coverage, drone footage and your ceremony and speeches in full. House of Tattersall is a wedding videographer in Staffordshire, based in Denstone and filming cinematic wedding films across the whole county. The first 50 miles of travel are included in the price, which covers the whole of Staffordshire, from Hanbury Wedding Barns and Foxtail Barns to The Ashes Barns. I take a maximum of 15 weddings a year.
       </p>
 
       <p className="mt-6 leading-relaxed text-[var(--ink-muted)]">
@@ -194,7 +194,7 @@ export default function StaffordshirePage() {
         <FaqSchema items={faqs} />
         <ServiceAreaSchema
           county="Staffordshire"
-          url="https://www.houseoftattersall.com/staffordshire-wedding/"
+          url="https://www.houseoftattersall.com/staffordshire-wedding-videographer/"
           venues={["Hanbury Wedding Barns", "Foxtail Barns", "The Ashes Barns"]}
         />
       </div>
