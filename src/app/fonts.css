@@ -1,0 +1,80 @@
+/* ==========================================================================
+   FONT PAIRING SWITCH
+
+   To try a different pairing: comment out the ACTIVE block below and
+   uncomment one of the others. Nothing else on the site needs touching.
+   The whole site reads --brand-serif and --brand-sans.
+
+   Fonts are self-hosted through @fontsource rather than loaded from Google.
+   That means no third-party request on every page view, no flash of the
+   wrong font while Google responds, and nothing for a cookie banner to
+   worry about. The files ship with the site.
+
+   Fraunces sits at roughly the same visual size as Georgia did, so heading
+   sizes are unchanged. Cormorant and Instrument Serif run noticeably
+   smaller, so if you pick one of those, say so and I will do a proper
+   pass over the heading sizes rather than guessing at a multiplier.
+   ========================================================================== */
+
+/* ---------- ACTIVE: Fraunces + Jost. Warm, characterful, a little wonky. */
+@import "@fontsource/fraunces/latin-300.css";
+@import "@fontsource/fraunces/latin-400.css";
+@import "@fontsource/fraunces/latin-400-italic.css";
+@import "@fontsource/fraunces/latin-500.css";
+@import "@fontsource/jost/latin-300.css";
+@import "@fontsource/jost/latin-400.css";
+@import "@fontsource/jost/latin-400-italic.css";
+@import "@fontsource/jost/latin-500.css";
+
+:root {
+  --brand-serif: "Fraunces", Georgia, "Times New Roman", serif;
+  --brand-sans: "Jost", ui-sans-serif, system-ui, -apple-system, sans-serif;
+}
+
+/* ---------- OPTION B: Playfair Display + Inter. Bold, familiar, editorial.
+@import "@fontsource/playfair-display/latin-400.css";
+@import "@fontsource/playfair-display/latin-400-italic.css";
+@import "@fontsource/playfair-display/latin-500.css";
+@import "@fontsource/inter/latin-300.css";
+@import "@fontsource/inter/latin-400.css";
+@import "@fontsource/inter/latin-500.css";
+
+:root {
+  --brand-serif: "Playfair Display", Georgia, serif;
+  --brand-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+}
+*/
+
+/* ---------- OPTION C: Instrument Serif + Inter. Modern, striking, tall.
+@import "@fontsource/instrument-serif/latin-400.css";
+@import "@fontsource/instrument-serif/latin-400-italic.css";
+@import "@fontsource/inter/latin-300.css";
+@import "@fontsource/inter/latin-400.css";
+@import "@fontsource/inter/latin-500.css";
+
+:root {
+  --brand-serif: "Instrument Serif", Georgia, serif;
+  --brand-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+}
+*/
+
+/* ---------- OPTION D: Cormorant Garamond + Jost. Closest to the logo.
+@import "@fontsource/cormorant-garamond/latin-300.css";
+@import "@fontsource/cormorant-garamond/latin-400.css";
+@import "@fontsource/cormorant-garamond/latin-400-italic.css";
+@import "@fontsource/cormorant-garamond/latin-600.css";
+@import "@fontsource/jost/latin-300.css";
+@import "@fontsource/jost/latin-400.css";
+@import "@fontsource/jost/latin-400-italic.css";
+@import "@fontsource/jost/latin-500.css";
+
+:root {
+  --brand-serif: "Cormorant Garamond", Georgia, serif;
+  --brand-sans: "Jost", ui-sans-serif, system-ui, sans-serif;
+}
+*/
+
+/* No global size multiplier here. A rule like `.font-serif { font-size: 1em }`
+   resolves against the parent element, so it silently flattens every
+   text-3xl and text-4xl on the site. If a pairing needs headings sized
+   differently, that is done per-heading rather than with one blunt rule. */
