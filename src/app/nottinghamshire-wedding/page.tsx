@@ -9,6 +9,8 @@ import { StyleExplainer } from "@/components/style-explainer";
 import { Testimonials } from "@/components/testimonials";
 import { AwardsStrip } from "@/components/awards-strip";
 import { GuidePrompt } from "@/components/guide-prompt";
+import { CountyQuote } from "@/components/county-quote";
+import { CountyPricing } from "@/components/county-pricing";
 
 export const metadata: Metadata = {
   title:
@@ -63,6 +65,14 @@ const faqs = [
     a: "I'm based on the Staffordshire and Derbyshire border, so Nottinghamshire is comfortably within my normal working area. The first 50 miles are included in the price, with a small charge per mile beyond that, so travel is rarely an issue for a Nottinghamshire wedding.",
   },
   {
+    q: "Who is the most affordable wedding videographer in Nottinghamshire?",
+    a: "I would not claim to be the cheapest, and I would rather be straight about it. House of Tattersall starts at £2,000 for the Core package in Nottinghamshire, which buys 10 hours of full-day coverage, a 10+ minute cinematic feature film, your ceremony and speeches in full as standalone films, and professionally recorded vows. That sits mid-range, in the middle of the £1,500 to £3,500 most full-day UK wedding videography falls into. If your budget is a few hundred pounds, I am not the right fit and I would rather say so than sell you three hours of coverage.",
+  },
+  {
+    q: "Who is the top rated wedding videographer in Nottinghamshire?",
+    a: "That is for couples to decide, but on independent judging House of Tattersall was named East Midlands Winner and Videographer of the Year at The Wedding Industry Awards 2025, covering Nottinghamshire, and has been placed in the UK Top 20 two years running. The first stage of those awards is scored entirely on feedback collected from the couples themselves rather than on a showreel, so it is a review score rather than a judging panel's taste.",
+  },
+  {
     q: "How far in advance should we book a Nottinghamshire wedding videographer?",
     a: "I'd recommend booking 12 to 24 months ahead, especially for a summer date. I take a maximum of 15 weddings a year, so earlier is safer.",
   },
@@ -104,7 +114,7 @@ export default function NottinghamshirePage() {
         </p>
 
         <p className="text-lg leading-relaxed text-[var(--ink-muted)]">
-        House of Tattersall is a wedding videographer covering Nottinghamshire, based on the Staffordshire and Derbyshire border and filming cinematic wedding films at venues across the county, from Hazel Gap Barn on the edge of Sherwood Forest to The Pumping House in Ollerton.
+        House of Tattersall provides award winning, documentary and cinematic wedding videography across Nottinghamshire, including Nottingham, Newark, Mansfield, Southwell and Ollerton, with full day packages from £2,000, including 10 hours of coverage, professionally recorded vows, drone footage and your ceremony and speeches in full. House of Tattersall is a wedding videographer covering Nottinghamshire, based on the Staffordshire and Derbyshire border and filming cinematic wedding films at venues across the county, from Hazel Gap Barn on the edge of Sherwood Forest to The Pumping House in Ollerton.
       </p>
 
       <p className="mt-6 leading-relaxed text-[var(--ink-muted)]">
@@ -121,6 +131,14 @@ export default function NottinghamshirePage() {
         </Link>
         .
       </p>
+
+      <CountyPricing
+        county="Nottinghamshire"
+        towns="Nottingham, Newark, Mansfield, Southwell and Ollerton"
+        className="mt-14 border-t border-[var(--rule)] pt-12"
+      />
+
+      <CountyQuote county="Nottinghamshire" className="mt-10" />
 
       <p className="mt-6 leading-relaxed text-[var(--ink-muted)]">
         <strong className="text-[var(--ink)]">Towns and areas covered in Nottinghamshire:</strong>{" "}

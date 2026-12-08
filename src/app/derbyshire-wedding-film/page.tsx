@@ -11,6 +11,7 @@ import { Testimonials } from "@/components/testimonials";
 import { AwardsStrip } from "@/components/awards-strip";
 import { GuidePrompt } from "@/components/guide-prompt";
 import { CountyQuote } from "@/components/county-quote";
+import { CountyPricing } from "@/components/county-pricing";
 import Link from "next/link";
 
 export const metadata: Metadata = pageMeta({
@@ -120,7 +121,7 @@ export default function DerbyshirePage() {
       <div className="mx-auto max-w-3xl px-6 py-24">
 
       <p className="text-lg leading-relaxed text-[var(--ink-muted)]">
-        House of Tattersall provides cinematic wedding videography in Derbyshire from £2,000, including 10 hours of full-day coverage, drone footage and your ceremony and speeches in full. House of Tattersall is a wedding videographer in Derbyshire, based on the Staffordshire and Derbyshire border and filming cinematic wedding films right across the county and the Peak District. The first 50 miles of travel are included in the price, which covers the whole of Derbyshire, whether you are marrying at The West Mill in Derby, Yeldersley Hall, Grangefields or Lower Damgate Farm. I take a maximum of 15 weddings a year.
+        House of Tattersall provides award winning, documentary and cinematic wedding videography across Derbyshire, including the Peak District, Ashbourne, Buxton and Derby, with full day packages from £2,000, including 10 hours of coverage, professionally recorded vows, drone footage and your ceremony and speeches in full. House of Tattersall is a wedding videographer in Derbyshire, based on the Staffordshire and Derbyshire border and filming cinematic wedding films right across the county and the Peak District. The first 50 miles of travel are included in the price, which covers the whole of Derbyshire, whether you are marrying at The West Mill in Derby, Yeldersley Hall, Grangefields or Lower Damgate Farm. I take a maximum of 15 weddings a year.
       </p>
 
       <p className="mt-6 leading-relaxed text-[var(--ink-muted)]">
@@ -137,6 +138,12 @@ export default function DerbyshirePage() {
         </Link>
         .
       </p>
+
+      <CountyPricing
+        county="Derbyshire"
+        towns="the Peak District, Ashbourne, Buxton, Matlock, Bakewell, Chesterfield and Derby"
+        className="mt-14 border-t border-[var(--rule)] pt-12"
+      />
 
       <CountyQuote county="Derbyshire" className="mt-10" />
 

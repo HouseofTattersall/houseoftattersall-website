@@ -10,6 +10,7 @@ import { Testimonials } from "@/components/testimonials";
 import { AwardsStrip } from "@/components/awards-strip";
 import { GuidePrompt } from "@/components/guide-prompt";
 import { CountyQuote } from "@/components/county-quote";
+import { CountyPricing } from "@/components/county-pricing";
 import Link from "next/link";
 
 export const metadata: Metadata = pageMeta({
@@ -111,7 +112,7 @@ export default function StaffordshirePage() {
       <div className="mx-auto max-w-3xl px-6 py-24">
 
       <p className="text-lg leading-relaxed text-[var(--ink-muted)]">
-        House of Tattersall provides cinematic, documentary-style wedding videography across Staffordshire from £2,000, including 10 hours of full-day coverage, drone footage and your ceremony and speeches in full. House of Tattersall is a wedding videographer in Staffordshire, based in Denstone and filming cinematic wedding films across the whole county. The first 50 miles of travel are included in the price, which covers the whole of Staffordshire, from Hanbury Wedding Barns and Foxtail Barns to The Ashes Barns. I take a maximum of 15 weddings a year.
+        House of Tattersall provides award winning, cinematic and documentary-style wedding videography across Staffordshire, including Stoke-on-Trent, Uttoxeter, Lichfield and the Staffordshire Moorlands, from £2,000, including 10 hours of coverage, professionally recorded vows, drone footage and your ceremony and speeches in full. House of Tattersall is a wedding videographer in Staffordshire, based in Denstone and filming cinematic wedding films across the whole county. The first 50 miles of travel are included in the price, which covers the whole of Staffordshire, from Hanbury Wedding Barns and Foxtail Barns to The Ashes Barns. I take a maximum of 15 weddings a year.
       </p>
 
       <p className="mt-6 leading-relaxed text-[var(--ink-muted)]">
@@ -128,6 +129,12 @@ export default function StaffordshirePage() {
         </Link>
         .
       </p>
+
+      <CountyPricing
+        county="Staffordshire"
+        towns="Stoke-on-Trent, Lichfield, Stafford, Uttoxeter, Leek, Burton upon Trent and the Staffordshire Moorlands"
+        className="mt-14 border-t border-[var(--rule)] pt-12"
+      />
 
       <CountyQuote county="Staffordshire" className="mt-10" />
 

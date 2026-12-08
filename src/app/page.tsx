@@ -43,6 +43,10 @@ const faqs = [
     a: "House of Tattersall is based in Denstone, Staffordshire, on the Derbyshire border, filming cinematic wedding films across Staffordshire, Derbyshire and Nottinghamshire, and UK-wide. I regularly film weddings across the UK. The first 50 miles are included in the price, which covers all of Staffordshire and Derbyshire, and there's a small charge per mile beyond that. I'm available for destination weddings in Europe too, and I've filmed professionally in France, Amsterdam, Germany and Switzerland for commercial clients, so working abroad is familiar ground. Every wedding I've filmed so far has been in the UK.",
   },
   {
+    q: "How would you describe your filming style?",
+    a: "My films are cinematic, emotional, and story-driven. In practice that means: natural light over artificial staging, real audio from your vows and speeches rather than music-only edits, a moody editorial colour grade rather than a bright social-media look, and an edit built around the story of your day rather than a chronological checklist. I don't direct or re-stage moments, if it happens, I capture it; if I miss it, I let it go. That's what gives the finished film its documentary, cinematic feel rather than a produced one.",
+  },
+  {
     q: "How far in advance should we book a wedding videographer in Derbyshire or Staffordshire?",
     a: "Most couples book 12 to 24 months in advance, especially for peak summer dates. I take a maximum of 15 weddings a year to keep every film personal and carefully crafted, so it's always worth enquiring as early as possible.",
   },
@@ -53,10 +57,6 @@ const faqs = [
   {
     q: "How long does it take to receive our wedding film?",
     a: "Expect your teaser within 6 to 9 weeks of the wedding, with everything else following within a week of that.",
-  },
-  {
-    q: "How would you describe your filming style?",
-    a: "My films are cinematic, emotional, and story-driven. In practice that means: natural light over artificial staging, real audio from your vows and speeches rather than music-only edits, a moody editorial colour grade rather than a bright social-media look, and an edit built around the story of your day rather than a chronological checklist. I don't direct or re-stage moments, if it happens, I capture it; if I miss it, I let it go. That's what gives the finished film its documentary, cinematic feel rather than a produced one.",
   },
   {
     q: "Is wedding videography really worth it?",
@@ -131,7 +131,7 @@ export default function Home() {
         </div>
       </section>
 
-      <QuickAnswers items={faqs.slice(0, 3)} className="pt-10 pb-4" />
+      <QuickAnswers items={faqs.slice(0, 4)} className="pt-10 pb-4" />
 
       <AwardsStrip />
 
@@ -265,7 +265,7 @@ export default function Home() {
           Frequently asked questions
         </h2>
         <div className="mt-12">
-          <Faq items={faqs.slice(3)} />
+          <Faq items={faqs.slice(4)} />
         </div>
         <FaqSchema items={faqs} />
       </section>
