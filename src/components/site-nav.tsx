@@ -8,6 +8,10 @@ const locations = [
   { href: "/staffordshire-wedding-videographer/", label: "Staffordshire" },
   { href: "/nottinghamshire-wedding/", label: "Nottinghamshire" },
   { href: "/west-mill-wedding-videographer/", label: "The West Mill, Derby" },
+  {
+    href: "/hanbury-wedding-barns-videographer/",
+    label: "Hanbury Wedding Barns",
+  },
 ];
 
 const primary = [

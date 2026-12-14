@@ -25,6 +25,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
     "/staffordshire-wedding-videographer",
     "/nottinghamshire-wedding",
     "/west-mill-wedding-videographer",
+    "/hanbury-wedding-barns-videographer",
+    "/wedding-videography-prices",
     "/guide",
     "/awards",
     "/blog",

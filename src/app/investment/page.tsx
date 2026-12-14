@@ -182,6 +182,16 @@ export default function InvestmentPage() {
         <p className="mt-5 font-serif text-xl text-[var(--khaki)] italic">
           Wedding films start from £2,000
         </p>
+        <p className="mt-3 text-sm text-[var(--ink-faint)]">
+          Every figure in one place, including the extras, is on the{" "}
+          <Link
+            href="/wedding-videography-prices/"
+            className="text-[var(--khaki)] underline underline-offset-4"
+          >
+            wedding videography prices page
+          </Link>
+          .
+        </p>
 
         {/* Packages */}
         <div className="mt-14 grid gap-7 md:grid-cols-2">

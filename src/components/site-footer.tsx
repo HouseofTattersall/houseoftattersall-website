@@ -39,8 +39,20 @@ export function SiteFooter() {
           >
             The West Mill Wedding Videographer
           </Link>
+          <Link
+            href="/hanbury-wedding-barns-videographer/"
+            className="hover:text-[var(--khaki)]"
+          >
+            Hanbury Wedding Barns Videographer
+          </Link>
           <Link href="/investment/" className="hover:text-[var(--khaki)]">
             Investment
+          </Link>
+          <Link
+            href="/wedding-videography-prices/"
+            className="hover:text-[var(--khaki)]"
+          >
+            Wedding Videography Prices
           </Link>
           <Link href="/guide/" className="hover:text-[var(--khaki)]">
             The Honest Guide
