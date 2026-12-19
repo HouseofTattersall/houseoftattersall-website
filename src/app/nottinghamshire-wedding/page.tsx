@@ -42,6 +42,13 @@ const venues: Venue[] = [
     body: "This one holds a special place for me: it's where I collected my Regional Winner award for the East Midlands. The diversity of filming locations inside one venue is genuinely unmatched around here. The double-height Engine Hall, with light flooding through full-length arched windows and a glass ceiling, is breathtaking by day and a completely different room by night. The Ollerton Room has parquet flooring and original paned windows looking out over Sherwood Forest. The mezzanine above the Conservatory gives you elevated shots looking down into the Engine Hall, and some of my favourite frames of all time have come from up there. Three acres of ancient Sherwood Forest woodland surround it.",
   },
   {
+    /* Copy written by Claude, 19 December 2026, deliberately kept to facts
+       only. Replace with Andy's own words when he has them. */
+    name: "Norwood Park, Southwell",
+    body: "A country house estate at Southwell in Nottinghamshire. Michaela and Adam were married here and their film is below. The first 50 miles of travel are included, which covers Nottinghamshire, so there is no travel charge.",
+    videoId: "buyo1z0k",
+  },
+  {
     name: "Cockliffe Country House",
     body: "A smaller, more intimate country house wedding, and one where the scale works in your favour on film. Fewer guests means cleaner audio on the vows and speeches, and every reaction in the room is worth capturing rather than lost in a crowd.",
   },

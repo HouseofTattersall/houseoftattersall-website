@@ -283,7 +283,7 @@ export function PersonSchema() {
 export function FilmListSchema({
   films,
 }: {
-  films: { couple: string; venue: string; videoId: string }[];
+  films: { couple?: string; venue: string; videoId: string }[];
 }) {
   return (
     <JsonLd
@@ -297,8 +297,12 @@ export function FilmListSchema({
           position: i + 1,
           item: {
             "@type": "VideoObject",
-            name: `${film.couple}, ${film.venue.split(" | ")[0]}`,
-            description: `A cinematic wedding film by House of Tattersall for ${film.couple}, filmed at ${film.venue.split(" | ")[0]}.`,
+            name: film.couple
+              ? `${film.couple}, ${film.venue.split(" | ")[0]}`
+              : `A wedding film at ${film.venue.split(" | ")[0]}`,
+            description: film.couple
+              ? `A cinematic wedding film by House of Tattersall for ${film.couple}, filmed at ${film.venue.split(" | ")[0]}.`
+              : `A cinematic wedding film by House of Tattersall, filmed at ${film.venue.split(" | ")[0]}.`,
             thumbnailUrl: `${SITE}/images/banner-films.jpg`,
             embedUrl: `https://galleries.vidflow.co/videos/${film.videoId}`,
             publisher: { "@id": `${SITE}/#business` },

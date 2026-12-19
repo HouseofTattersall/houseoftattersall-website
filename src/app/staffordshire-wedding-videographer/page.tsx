@@ -44,6 +44,7 @@ const venues: Venue[] = [
     name: "Foxtail Barns",
     guide: "/blog/foxtail-barns-wedding-videographer/",
     body: "The ceremony conservatory is a videographer's dream for light, and the acoustics mean I can capture your vows and readings cleanly without intrusive kit. Even on a grey Staffordshire day the ceremony barn seems to glow, and the walled garden gives soft, diffused light for the quieter, more intimate shots. The iconic bridge on the grounds is where golden hour portraits really come alive. I've filmed here often enough now that I know every corner and where the light falls at different times of day, which means less time working out the venue on your wedding day and more time actually capturing it.",
+    videoId: "f5xswxcq"
   },
   {
     name: "The Ashes Barns",

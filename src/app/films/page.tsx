@@ -17,7 +17,14 @@ export const metadata: Metadata = pageMeta({
 });
 
 
-const films = [
+type Film = {
+  couple?: string;
+  venue: string;
+  videoId: string;
+  venuePage?: { href: string; label: string };
+};
+
+const films: Film[] = [
   {
     couple: "Ashton & Ben",
     venue: "Irnham Hall, Lincolnshire | 2026",
@@ -79,6 +86,58 @@ const films = [
     videoId: "356a0a1b",
     venuePage: { href: "/west-mill-wedding-videographer/", label: "The West Mill" },
   },
+  /* Added 19 December 2026. */
+  {
+    couple: "Claire & Luke",
+    venue: "Stretton Manor Barn, Derbyshire | 2023",
+    videoId: "na1k5o9w",
+  },
+  {
+    couple: "Harriet & James",
+    venue: "Foxtail Barns, Staffordshire | 2025",
+    videoId: "f5xswxcq",
+    venuePage: {
+      href: "/staffordshire-wedding-videographer/",
+      label: "Foxtail Barns",
+    },
+  },
+  {
+    couple: "Katie & Ashley",
+    venue: "The West Mill, Derbyshire | 2024",
+    videoId: "crlerd33",
+    venuePage: {
+      href: "/west-mill-wedding-videographer/",
+      label: "The West Mill",
+    },
+  },
+  {
+    couple: "Clemmie & Karl",
+    venue: "Yeldersley Hall, Derbyshire | 2024",
+    videoId: "wzf1jghg",
+    venuePage: {
+      href: "/derbyshire-wedding-film/",
+      label: "Yeldersley Hall",
+    },
+  },
+  {
+    couple: "Georgia & Marc",
+    venue: "Ten Streets Social, Liverpool | 2025",
+    videoId: "tux4mpv8",
+  },
+  {
+    couple: "Hannah & Luke",
+    venue: "Grangefields, Derbyshire | 2024",
+    videoId: "z3jbrbvr",
+    venuePage: {
+      href: "/derbyshire-wedding-film/",
+      label: "Grangefields",
+    },
+  },
+  {
+    couple: "Michaela & Adam",
+    venue: "Norwood Park, Nottinghamshire | 2025",
+    videoId: "buyo1z0k",
+  },
 ];
 
 export default function FilmsPage() {
@@ -97,13 +156,18 @@ export default function FilmsPage() {
 
       <div className="mt-16 grid gap-10 sm:grid-cols-2 lg:grid-cols-3">
         {films.map((film) => (
-          <div key={`${film.couple}-${film.venue}`}>
-            <VideoEmbed id={film.videoId} title={`${film.couple}, ${film.venue}`} />
+          <div key={film.videoId}>
+            <VideoEmbed
+              id={film.videoId}
+              title={film.couple ? `${film.couple}, ${film.venue}` : film.venue}
+            />
             <p className="mt-3 text-sm tracking-wide text-[var(--ink)] uppercase">
-              {film.couple}
+              {film.couple ?? film.venue.split(", ")[0]}
             </p>
-            <p className="text-sm text-[var(--ink-faint)]">{film.venue}</p>
-            {"venuePage" in film && film.venuePage ? (
+            <p className="text-sm text-[var(--ink-faint)]">
+              {film.couple ? film.venue : film.venue.split(", ").slice(1).join(", ")}
+            </p>
+            {film.venuePage ? (
               <p className="mt-2 text-sm">
                 <Link
                   href={film.venuePage.href}

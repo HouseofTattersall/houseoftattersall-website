@@ -49,11 +49,21 @@ const venues: Venue[] = [
     name: "Grangefields by Cripps & Co",
     guide: "/blog/grangefields-derbyshire/",
     body: "The ceremony room here has a red-brick, vaulted-ceiling feel with natural light flooding through the windows, perfect for the moment you're exchanging vows. The Funktion-One sound system in the barn means I get genuinely clean audio off the desk for speeches and toasts, which is rarer than you'd think at barn venues. The Tuscan-inspired courtyard is where I'd point you for golden hour portraits, with the countryside behind you, and the open show kitchen in the dining barn means the atmosphere during the wedding breakfast and speeches is something else. You can feel it in the footage. The private drive up to the venue sets the tone before the day's even started.",
+    videoId: "z3jbrbvr"
+  },
+  {
+    /* Copy written by Claude, 19 December 2026, deliberately kept to facts
+       only. Andy has not filmed here enough to have his own observations on
+       the page yet. Replace this with his words when he has them. */
+    name: "Stretton Manor Barn",
+    body: "A barn venue at Stretton, near Chesterfield, in the north east of Derbyshire. Claire and Luke were married here and their film is below. Anywhere in Derbyshire sits inside the first 50 miles, so there is no travel charge to get here.",
+    videoId: "na1k5o9w",
   },
   {
     name: "Yeldersley Hall",
     guide: "/blog/yeldersley-hall-wedding-videographer-derbyshire/",
     body: "Capped at 80 guests, which sounds like a small detail but it isn't. It means cleaner audio on your vows, speeches and the laughter in between, without a room full of side conversation to fight against. The bridal suite has genuinely great light and views for getting-ready footage, and because the venue includes accommodation for 14, I can capture your morning without anyone watching the clock. The function room does double duty as ceremony space and evening reception, so your film gets a real shift in mood between the two. Across the 12 acres of grounds I can get drone footage over the Derbyshire countryside without restriction, and the marquee (available April to December) fills with the same soft, natural light as the rest of the venue.",
+    videoId: "wzf1jghg"
   },
 ];
 

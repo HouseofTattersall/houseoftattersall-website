@@ -36,6 +36,11 @@ const films = [
     year: "2025",
     videoId: "356a0a1b",
   },
+  {
+    couple: "Katie & Ashley",
+    year: "2024",
+    videoId: "crlerd33",
+  },
 ];
 
 /**
@@ -198,8 +203,9 @@ export default function WestMillPage() {
             Wedding films made at The West Mill
           </h2>
           <p className="mt-4 leading-relaxed text-[var(--ink-muted)]">
-            Two weddings at the same venue, a year apart, that look nothing like
-            each other. That is the point of filming a place more than once.
+            Three weddings at the same venue, across three different years,
+            that look nothing like each other. That is the point of filming a
+            place more than once.
           </p>
           <div className="mt-10 space-y-12">
             {films.map((film) => (
