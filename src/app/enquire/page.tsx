@@ -6,7 +6,6 @@ import { EnquiryForm } from "@/components/enquiry-form";
 import { CtaBand } from "@/components/cta";
 import { BreadcrumbSchema } from "@/components/schema";
 import { Journey } from "@/components/journey";
-import { AvailabilityNote } from "@/components/availability-note";
 
 export const metadata: Metadata = pageMeta({
   title:
@@ -35,8 +34,6 @@ export default function EnquirePage() {
             let&apos;s talk.
           </p>
         </div>
-
-        <AvailabilityNote className="mt-10" />
 
         {/* The form comes first: this is the one page where someone has
             already decided to get in touch. The journey sits just above it,

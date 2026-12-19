@@ -30,6 +30,17 @@ Getting these wrong across pages was a real problem once already. Check against 
     **not** describe it as "everything in Core": the packages are listed
     separately. Published saving line: "Save £340 compared with adding these to
     Core as extras" (2000 + 495 + 195 + 450 = 3140).
+  - **The Short Story, £1,495** (added 19 December 2026). **2027 dates only,
+    limited availability.** A **4-5 minute highlight film** and **3-5 social
+    media reels**, one videographer, coverage from **1 hour before the
+    ceremony until 30 minutes after the first dance** (around 8 hours), **6
+    week expected turnaround**. **Ceremony and speeches are NOT included**;
+    they are **£175** each or **£275** together. **Early bird £1,350** if the
+    couple enquires and pays the £200 deposit by **31 January 2027**, which
+    expires by itself in `src/components/short-story.tsx`.
+  - The **headline starting price stays £2,000** (Andy's call, 19 December
+    2026). The Short Story is a limited offer, not the normal rate, so do not
+    change "from £2,000" across the site, and schema `minPrice` stays 2000.
   - **Extras:** social media trailer (60 sec) **£195**, highlight film (4-6
     min) **£495**, second videographer **£450**, home movie (docufilm)
     **£400**. The trailer and highlight film can be added up to **one week**

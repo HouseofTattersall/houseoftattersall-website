@@ -479,7 +479,7 @@ If you are getting married in [Derbyshire](/derbyshire-wedding-film/), [Stafford
       },
       {
         q: "Are the ceremony and speeches included as standard?",
-        a: "Yes, in both packages, as standalone films at no extra cost. They used to be paid add-ons. They are the films couples rewatch most, so they are now included.",
+        a: "Yes, on Core and The Complete Story, as standalone films at no extra cost. They used to be paid add-ons. They are the films couples rewatch most, so they are now included. The exception is The Short Story, the limited 2027 package, where they are optional extras at £175 each or £275 together.",
       },
       {
         q: "How long do wedding films take to arrive?",

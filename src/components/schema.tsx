@@ -351,6 +351,10 @@ export function PackagesSchema() {
               name: "The Complete Story package with one videographer: five films, a 60 second social media trailer, a 4 to 6 minute highlight film, a 14 to 18 minute feature film, ceremony in full and speeches in full",
               price: 2550,
             },
+            {
+              name: "The Short Story package, 2027 dates only, limited availability: a 4 to 5 minute highlight film and 3 to 5 social media reels, one videographer, around 8 hours of coverage. Ceremony and speeches are optional extras on this package.",
+              price: 1495,
+            },
             { name: "Social media trailer, 60 seconds", price: 195 },
             { name: "Highlight film, 4 to 6 minutes", price: 495 },
             { name: "Second videographer for the day", price: 450 },

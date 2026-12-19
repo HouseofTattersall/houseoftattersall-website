@@ -14,6 +14,7 @@ import { PackagePicker } from "@/components/package-picker";
 import { ReactionVideo } from "@/components/reaction-video";
 import { VintageFootage } from "@/components/vintage-footage";
 import { GuidePrompt } from "@/components/guide-prompt";
+import { ShortStory } from "@/components/short-story";
 import { Faq } from "@/components/faq";
 
 export const metadata: Metadata = pageMeta({
@@ -181,6 +182,16 @@ export default function InvestmentPage() {
         </p>
         <p className="mt-5 font-serif text-xl text-[var(--khaki)] italic">
           Wedding films start from £2,000
+        </p>
+        <p className="mt-3 text-sm text-[var(--ink-faint)]">
+          For 2027 only there is also{" "}
+          <Link
+            href="#short-story"
+            className="text-[var(--khaki)] underline underline-offset-4"
+          >
+            The Short Story at £1,495
+          </Link>
+          , a shorter day on a limited number of dates.
         </p>
         <p className="mt-3 text-sm text-[var(--ink-faint)]">
           Every figure in one place, including the extras, is on the{" "}
@@ -368,6 +379,8 @@ export default function InvestmentPage() {
           all of Staffordshire and Derbyshire, with a small charge per mile
           beyond that. Get in touch for exact availability for your date.
         </p>
+
+        <ShortStory className="pt-16" />
 
         {/* Optional extras */}
         <section className="pt-16">

@@ -46,6 +46,16 @@ const packages: Row[] = [
   },
 ];
 
+const shortStory: Row[] = [
+  {
+    name: "The Short Story",
+    price: "£1,495",
+    films: "2027 dates only, limited availability",
+    detail:
+      "A 4 to 5 minute highlight film and 3 to 5 social media reels, one videographer, coverage from an hour before the ceremony until half an hour after the first dance, around 8 hours. £1,350 if you enquire and pay your £200 deposit by 31 January 2027. Your ceremony and speeches are not included in this one; they are £175 each, or £275 together.",
+  },
+];
+
 const extras: Row[] = [
   {
     name: "Social media trailer",
@@ -109,7 +119,7 @@ const faqs = [
   },
   {
     q: "Are there any hidden costs?",
-    a: "No. The first 50 miles of travel are included, which covers all of Staffordshire and Derbyshire. Beyond 50 miles there is a small charge per mile, which is quoted before you book rather than after. Your ceremony and speeches in full are included rather than being paid add-ons, and vintage camera footage is free on request.",
+    a: "No. The first 50 miles of travel are included, which covers all of Staffordshire and Derbyshire. Beyond 50 miles there is a small charge per mile, which is quoted before you book rather than after. Your ceremony and speeches in full are included as standard on Core and The Complete Story rather than being paid add-ons, and vintage camera footage is free on request. The one exception is The Short Story, the limited 2027 package, where they are optional extras and the page says so plainly.",
   },
   {
     q: "Can we pay in instalments?",
@@ -179,6 +189,18 @@ export default function PricesPage() {
             A £200 deposit secures your date and comes out of the price rather
             than being added to it. The balance is due six weeks before the
             wedding.
+          </p>
+        </div>
+
+        <div className="mt-16 border-t border-[var(--rule)] pt-12">
+          <h2 className="font-serif text-2xl text-[var(--khaki)]">
+            A shorter option, for 2027 only
+          </h2>
+          <Table rows={shortStory} />
+          <p className="mt-5 text-sm leading-relaxed text-[var(--ink-faint)]">
+            A shorter day and a shorter film, on a limited number of 2027
+            dates. Core at £2,000 is still the one most couples should book,
+            and it is what the rest of this page is about.
           </p>
         </div>
 
