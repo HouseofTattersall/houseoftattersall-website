@@ -140,6 +140,18 @@ export default function StaffordshirePage() {
       <CountyQuote county="Staffordshire" className="mt-10" />
 
       <p className="mt-6 leading-relaxed text-[var(--ink-muted)]">
+        <strong className="text-[var(--ink)]">Style, cameras and drone:</strong>{" "}
+        Every House of Tattersall wedding film in Staffordshire includes cinematic
+        multi-angle ceremony coverage, two or three angles on the ceremony and
+        the speeches, professionally recorded vows and speeches rather than a
+        music-only edit, and drone footage wherever venue permissions, the
+        weather and flight regulations allow. The look is documentary first:
+        natural light, moments caught as they happen rather than staged, and a
+        moody editorial colour grade applied in the edit rather than on the
+        day.
+      </p>
+
+      <p className="mt-6 leading-relaxed text-[var(--ink-muted)]">
         <strong className="text-[var(--ink)]">Towns and areas covered in Staffordshire:</strong>{" "}
         Stoke-on-Trent, Lichfield, Stafford, Uttoxeter, Leek, Burton upon Trent and the Staffordshire Moorlands. If your venue is anywhere in Staffordshire, it is
         within the first 50 miles and there is no travel charge.

@@ -75,6 +75,13 @@ export default function AboutPage() {
           />
         </div>
         <div className="space-y-5 leading-relaxed text-[var(--ink-muted)] md:w-3/5">
+        <p className="text-lg text-[var(--ink)]">
+          House of Tattersall provides cinematic, documentary-style wedding
+          videography across Derbyshire, Staffordshire and Nottinghamshire,
+          filming a maximum of 15 weddings a year, every one filmed personally
+          by Andy Tattersall from Denstone on the Staffordshire and Derbyshire
+          border. Packages start at £2,000.
+        </p>
         <p>I&apos;m Andy, the one behind the camera at House of Tattersall.</p>
         <p>
           I&apos;m a wedding videographer based in Denstone, Staffordshire, and

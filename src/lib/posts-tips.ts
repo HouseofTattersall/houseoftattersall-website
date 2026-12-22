@@ -1375,4 +1375,94 @@ If your budget does not stretch to any of this, say so when you enquire. I would
       },
     ],
   },
+  {
+    slug: "why-i-made-the-short-story",
+    title: "Why I Made The Short Story",
+    category: "Updates",
+    date: "22 December 2026",
+    banner: "/images/banner-investment.jpg",
+    excerpt:
+      "There is a place for content creators at weddings. This package is for the couples who want that speed, and still want something to watch with the grandchildren.",
+    seoTitle: "Why I Made The Short Story | A Reduced Wedding Film Package",
+    seoDescription:
+      "The thinking behind The Short Story, a £1,495 wedding film package for 2027: content creator speed, with a film you will still be watching years later.",
+    body: `
+The Short Story is the reduced option. Before anything else, that is what it is, and I would rather say so plainly than dress it up as something it is not.
+
+But there is a reason it exists, and the reason is not really about money.
+
+## Content creators are good, and I mean that
+
+I firmly believe there is a place for content creators in weddings. They suit the now very well. The instant product, for couples to see so soon after their wedding.
+
+I love this. It is something I would have considered, and I know full well my wife definitely would have.
+
+I am not going to pretend otherwise so that I look better by comparison. If what you want is your day on your phone by Monday, a content creator will do that better and faster than I will, and you should book one.
+
+## Who this package is for
+
+The Short Story is for the couples who are considering a content creator but still want something a little more for later down the line. Something they would watch with the family, rather than just leave on their phone.
+
+That is the whole idea. Speed and shareability now, and a film that still means something in ten years.
+
+## What it actually is
+
+It is designed to be fast paced, and to highlight the key moments of the day.
+
+It comes with a series of moments, which are essentially reels but made with a little more precision. If you want me to pick the moments, I will. If you would prefer to choose them, I can do that too.
+
+They are similar to a postcard of a particular moment in a day, but with a bit more cinema included.
+
+Alongside those, you get a 4 to 5 minute highlight film. That is the part you keep.
+
+## Who it is not for
+
+If you want your ceremony in full, your speeches in full, and a feature film that carries the whole story of the day, this is not the package. That is [Core at £2,000](/investment/), and it is still the one I would point most couples at.
+
+The Short Story covers from an hour before your ceremony until half an hour after your first dance, which is usually around eight hours rather than ten. Your ceremony and speeches are optional extras rather than included. I would rather you knew that now than found out later.
+
+## The honest version
+
+This package is absolutely for everyone. But it has been built for those who are thinking about what they can put on social media, while still having something to watch with the grandchildren way down the line.
+
+It is a little hype video of that moment in time, and I still aim to pull at all your emotions.
+
+That last part does not change whichever package you book.
+
+## The details
+
+- £1,495, for 2027 dates only, on a limited number of dates
+- £1,350 if you enquire and pay your £200 deposit by 31 January 2027
+- A 4 to 5 minute highlight film, and 3 to 5 moments
+- One videographer, around 8 hours of coverage
+- 6 week expected turnaround
+- Ceremony in full £175, speeches in full £175, or both for £275
+
+If you are weighing this up against a content creator rather than against a videographer, that is exactly the conversation I built it for. There is more on that in [wedding content creator or wedding videographer, do you need both](/blog/wedding-content-creator-vs-videographer/).
+
+!cta[Check your 2027 date](/enquire/)
+`,
+    faqs: [
+      {
+        q: "What is The Short Story package?",
+        a: "The Short Story is a £1,495 wedding film package from House of Tattersall, available on a limited number of 2027 dates. It produces a 4 to 5 minute highlight film and 3 to 5 shorter moments, filmed by one videographer across around 8 hours, from an hour before the ceremony until half an hour after the first dance, with a 6 week expected turnaround.",
+      },
+      {
+        q: "Is a wedding content creator better than a wedding videographer?",
+        a: "They do different jobs. A content creator gives you your day on your phone within days, which suits sharing it straight away. A wedding videographer gives you a film you will still watch years later. The Short Story exists for couples who want some of both: fast, shareable moments plus a highlight film worth keeping.",
+      },
+      {
+        q: "What are the moments in The Short Story?",
+        a: "They are essentially reels, made with a little more precision. Think of them as a postcard of a particular moment in the day with a bit more cinema included: the first look, the first kiss, the confetti, the speeches, the first dance. Andy can pick them, or the couple can choose them.",
+      },
+      {
+        q: "Does The Short Story include the ceremony and speeches?",
+        a: "No, not as standard. They are optional extras at £175 each, or £275 for both. They are included as standard on Core at £2,000 and on The Complete Story. If having the ceremony and speeches in full matters to you, Core is the better package.",
+      },
+      {
+        q: "How much is The Short Story and how long is the offer open?",
+        a: "£1,495, or £1,350 if you enquire and pay the £200 deposit by 31 January 2027. It is for 2027 dates only and the number of dates is limited.",
+      },
+    ],
+  },
 ];

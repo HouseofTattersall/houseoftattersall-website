@@ -123,6 +123,15 @@ export function ShortStory({ className = "" }: { className?: string }) {
         </div>
       </div>
 
+      <p className="mt-7">
+        <Link
+          href="/blog/why-i-made-the-short-story/"
+          className="inline-block rounded-full border border-[var(--khaki)] px-7 py-3 text-xs tracking-[0.15em] text-[var(--khaki)] uppercase transition-colors hover:bg-[var(--khaki)] hover:text-[var(--paper)]"
+        >
+          Why I made this package
+        </Link>
+      </p>
+
       <p className="mt-5 text-sm leading-relaxed text-[var(--ink-faint)]">
         This is a shorter day and a shorter film, offered on a limited number
         of 2027 dates. If you want the full day covered, the ceremony and
