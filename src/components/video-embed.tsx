@@ -13,6 +13,7 @@ export function VideoEmbed({
   title,
   priority = false,
   source = "vidflow",
+  aspect = "16:9",
 }: {
   /** Vidflow video id, or the YouTube id when source is "youtube" */
   id: string;
@@ -20,9 +21,15 @@ export function VideoEmbed({
   /** Set for an above-the-fold film so it loads immediately rather than on scroll. */
   priority?: boolean;
   source?: VideoSource;
+  /** "9:16" shows a vertical film at its own shape rather than letterboxed. */
+  aspect?: "16:9" | "9:16";
 }) {
   return (
-    <div className="relative h-0 w-full overflow-hidden bg-[var(--paper-alt)] pb-[56.25%]">
+    <div
+      className={`relative h-0 w-full overflow-hidden bg-[var(--paper-alt)] ${
+        aspect === "9:16" ? "pb-[177.78%]" : "pb-[56.25%]"
+      }`}
+    >
       <iframe
         className="absolute top-0 left-0 h-full w-full"
         src={embedUrl(id, source)}

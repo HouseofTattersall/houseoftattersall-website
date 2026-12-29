@@ -26,6 +26,15 @@ type Film = {
 
 const films: Film[] = [
   {
+    couple: "Josh & Emma",
+    venue: "Hawkstone Hall, Shropshire | 2026",
+    videoId: "xqzvk44k",
+    venuePage: {
+      href: "/blog/josh-emma-hawkstone-hall/",
+      label: "Hawkstone Hall",
+    },
+  },
+  {
     couple: "Ashton & Ben",
     venue: "Irnham Hall, Lincolnshire | 2026",
     videoId: "iei8p632",

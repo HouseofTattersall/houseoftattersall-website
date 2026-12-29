@@ -1465,4 +1465,155 @@ If you are weighing this up against a content creator rather than against a vide
       },
     ],
   },
+  {
+    slug: "josh-emma-hawkstone-hall",
+    title: "Josh & Emma at Hawkstone Hall",
+    category: "Real Weddings, Shropshire",
+    date: "21 November 2026",
+    banner: "/images/banner-films.jpg",
+    excerpt:
+      "A friend I have known most of my life, a venue that appears out of nowhere, a best man who missed it because his partner went into labour, and the only film I have started and ended with an interview.",
+    seoTitle: "Hawkstone Hall Wedding Videographer | Josh & Emma's Film",
+    seoDescription:
+      "A Hawkstone Hall wedding videographer on filming Josh and Emma in Shropshire: why it is a two videographer venue, the light, the drone, and who it suits.",
+    video: {
+      id: "xqzvk44k",
+      name: "Josh and Emma, Hawkstone Hall, Shropshire",
+      description:
+        "A cinematic wedding film by House of Tattersall for Josh and Emma, filmed at Hawkstone Hall in Shropshire in November 2026.",
+    },
+    body: `
+I have known Josh for most of my life. He is one of those friends who drifted out of the frame for a while, and I am glad to say we still are friends. Emma I had met once, in Tesco, and I honestly do not know whether I made a lasting impression that day. Either way, she trusted me, and she trusted Josh enough to know that I was right for their film.
+
+That is a slightly odd thing to carry into a wedding morning. You want to do a good job for everyone. You want to do a very good job for someone you have known since you were small.
+
+## The drive in
+
+Hawkstone Hall appears out of nowhere. The drive is next level, and then the place is just there in front of you, a proper hidden gem, beautiful and grand.
+
+Inside and out it is versatile, and that held up in November, which is not something you can say about every venue. There were so many quiet spots around the place that there was always more we could go and get.
+
+## Both of them got ready on site
+
+The gents had a games room, a bit of a cave, which is exactly the sort of room you want for that part of the morning. The ladies had a suite upstairs that was so spacious it made bridal prep easy, which is rarer than you would think. A lot of getting ready rooms are small, dark, and full of people.
+
+Exclusive use of the whole site meant we were not working around anybody else.
+
+## This is a two videographer venue
+
+I will say that plainly. This is one hundred per cent a two videographer location. It is a big venue, and even with a smaller guest list, two of us was absolutely needed in my opinion.
+
+I would make it work with one. I always would. But I know full well where the compromises would be, and at Hawkstone there would be a few.
+
+Because there were two of us, nothing got missed. We did have to switch roles occasionally depending on timing clashes and where in the building each of us was, which is the sort of thing you only get to do with a second pair of hands.
+
+It was a custom package, but the two videographers was the important part.
+
+## Timings went out of the window
+
+They did, completely. The venue did everything they could to claw it all back, and they did. These things happen and it is fine.
+
+The bigger thing was that the best man, Josh's brother Dan, had a partner who went into labour that morning. So plans changed.
+
+Josh's dad gave the speech instead, mocking Dan throughout, and turned it into one of the most special parts of the whole day. Those are the moments you cannot plan for and would never want to miss, and it is another reason I am glad there were two of us in the room.
+
+## The one thing I did differently
+
+Interviews. Just with Josh.
+
+I wanted something to start and end the film with, calm but full of love, and Josh has an excellent spoken tonality so I knew he could carry it. If you watch the film, that is what the opening and the closing are built on.
+
+It is not something I do as standard. On this day it was right.
+
+## The light
+
+The winter gardens were perfect all day. Clean light, consistently, which in late November is a gift.
+
+The ceremony room was beautiful and so spacious and calming. It is the thing I still think about from that day.
+
+The breakfast room was a little tighter, but manageable. I just asked everyone who was speaking to stand in a particular set of places and it was fine. Honestly, everything there was workable and easy, which is not me being polite.
+
+## Drone
+
+Allowed, and I flew. Beyond the house it is fields as far as you need to see, which on a crisp winter morning is exactly what you want.
+
+One small thing, and it really is small. Parking is not allowed at the front other than to drop bags off, which is right, but during drop off and collection there are inevitably cars there. It made getting the drone shots tight against the schedule. I have said the same about other venues and cars before. It is a minor gripe about a venue I otherwise have nothing bad to say about.
+
+## Nothing about it made my life harder
+
+The team, led by Angela Billings, were genuinely helpful to me and to the team all day.
+
+There was a lot of walking, but that was not the venue's fault. That was how we chose to structure the film, and it is another reason for two of us being there. Everything is either in one building or connected, which makes a videographer's day a lot easier than it sounds.
+
+We used pretty much the whole venue, apart from the tapestry ceremony room. With exclusive use we pushed the limits of what we could get, and loved every shot.
+
+## Filming in Shropshire
+
+Most of my work is in Derbyshire and Staffordshire, so if you are looking for a Shropshire wedding videographer, I am not local to you and I am not going to pretend otherwise. What I will say is that Shropshire is comfortably within reach from Denstone, I have filmed at Davenport House as well as Hawkstone, and the travel beyond the first 50 miles is a small charge per mile that I will quote you before you book rather than after.
+
+## How it compares
+
+Hawkstone is absolutely different to [The West Mill](/west-mill-wedding-videographer/), and it attracts a different style of couple, which is a good thing. [Irnham Hall](/blog/ashton-ben-irnham-hall/) is a little closer in feel.
+
+But this is a very prestigious venue. It suits a black tie wedding, or couples hunting for something closer to vogue.
+
+## Who Hawkstone Hall suits
+
+If you are booking Hawkstone, you are probably not making a decision based on what is cheapest, and you should not approach the film that way either.
+
+This is a venue for couples investing in something they want to watch fifty or sixty years from now, with children and grandchildren in the room. Elegance and sophistication, but underneath all of it, pure happiness. The grandness of the place does not get in the way of that, which is the thing that surprised me most.
+
+It is the kind of day where every detail has been thought about, and a film that only skims the surface of it would be a waste. Give it the coverage it deserves.
+
+## The team behind the day
+
+- Video: [House of Tattersall](https://www.instagram.com/houseoftattersallfilms/)
+- Photo: [Saint Wedding Photography](https://www.instagram.com/saintweddingphotography/)
+- Celebrant: Judy Teather Ceremonies
+- Venue: [Hawkstone Hall](https://www.instagram.com/hawkstone_hall/)
+- Signage: [Loved By Lucy Designs](https://www.instagram.com/lovedbylucydesigns/)
+- Cake: [Occasion Bespoke Cakes](https://www.instagram.com/occasion_bespoke_cakes/)
+- Band: Blush, via [Dirtbag Entertainment Agency](https://www.instagram.com/dirtbagentertainmentagency/)
+- DJ: DJ Zara, via [Dirtbag Entertainment Agency](https://www.instagram.com/dirtbagentertainmentagency/)
+- Florist: [Emma Jane Designs](https://www.instagram.com/emmajanedesigns/)
+- Dress: [Silk Brides](https://www.instagram.com/silkbrides/)
+- Groom suits: [Peter Posh Suits](https://www.instagram.com/peterposhsuit/)
+- Hair: [Bridal Hair by Michelle Jewess](https://www.instagram.com/bridalhairbymichellejewess/)
+- Make up: [EH Makeup Artistry](https://www.instagram.com/ehmakeupartistry_/)
+
+Josh, Emma, thank you. It was a privilege, and I am glad it was me.
+
+!cta[Check your Hawkstone Hall date](/enquire/)
+`,
+    faqs: [
+      {
+        q: "Who is the best wedding videographer for Hawkstone Hall?",
+        a: "House of Tattersall has filmed at Hawkstone Hall in Shropshire, covering Josh and Emma's November 2026 wedding with two videographers across the whole site. Films start at £2,000, and only 15 weddings are taken a year, every one filmed personally by Andy Tattersall from Denstone on the Staffordshire and Derbyshire border.",
+      },
+      {
+        q: "How much does a wedding videographer cost at Hawkstone Hall?",
+        a: "The Core package is £2,000 and includes a 10+ minute cinematic feature film with your ceremony and speeches in full as standalone films. The Complete Story is £2,800 and adds a second videographer, a 60 second social media trailer, a 4 to 6 minute highlight film and a 14 to 18 minute feature film, or £2,550 with one videographer. Hawkstone Hall sits beyond the first 50 miles, so there is a small charge per mile on top, quoted before you book.",
+      },
+      {
+        q: "Do you need two videographers at Hawkstone Hall?",
+        a: "In Andy's opinion, yes. Hawkstone Hall is a large venue and even with a smaller guest list two filmmakers were needed to cover it properly, including switching roles when timings clashed in different parts of the building. One videographer can work, but there would be compromises, and Andy would tell you where before you booked.",
+      },
+      {
+        q: "Can you fly a drone at Hawkstone Hall?",
+        a: "Yes, drone footage is permitted and was flown at Josh and Emma's wedding, subject as always to venue permissions, weather and flight regulations on the day. Beyond the house it is open fields, which suits aerial footage particularly well on a clear winter morning. Cars dropping off at the front can make timing the shots tight.",
+      },
+      {
+        q: "Is Hawkstone Hall good for a winter wedding film?",
+        a: "Yes. Josh and Emma married there in late November and the winter gardens held clean, consistent light all day. The ceremony room is spacious and calm, and because the spaces are connected within one building the day flows without weather-dependent moves outside.",
+      },
+      {
+        q: "Do you film weddings in Shropshire?",
+        a: "Yes. House of Tattersall is a Staffordshire based wedding videographer filming across Derbyshire, Staffordshire and Nottinghamshire, and Shropshire weddings are well within reach, including Hawkstone Hall and Davenport House. Shropshire sits beyond the first 50 miles of travel that are included in the price, so there is a small charge per mile on top, quoted before you book rather than after.",
+      },
+      {
+        q: "What kind of couple does Hawkstone Hall suit?",
+        a: "It is a prestigious venue that suits a black tie wedding, or couples after something closer to a fashion-led look. It is different in character to The West Mill in Derby and a little closer in feel to Irnham Hall. It suits couples investing in a film they intend to still be watching in fifty or sixty years.",
+      },
+    ],
+  },
 ];

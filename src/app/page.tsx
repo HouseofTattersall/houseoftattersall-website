@@ -12,6 +12,7 @@ import { GuidePrompt } from "@/components/guide-prompt";
 import { WhereIFilm } from "@/components/where-i-film";
 import { KnotRule } from "@/components/knot";
 import { QuickAnswers } from "@/components/quick-answers";
+import { TeaserFeature } from "@/components/teaser-feature";
 
 const films = [
   {
@@ -136,6 +137,13 @@ export default function Home() {
       <AwardsStrip />
 
       <FeaturedQuote />
+
+      <TeaserFeature
+        videoId="dfiy9bid"
+        heading="Josh and Emma at Hawkstone Hall"
+        body="Hawkstone Hall appears out of nowhere, and then it is suddenly very big and very grand in front of you. Two videographers, exclusive use of the whole site, and a best man who missed it because his partner went into labour that morning."
+        href="/blog/josh-emma-hawkstone-hall/"
+      />
 
       <section className="px-6 pt-6 pb-10">
         <div className="mx-auto max-w-4xl">
