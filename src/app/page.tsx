@@ -10,7 +10,7 @@ import { FeaturedQuote } from "@/components/featured-quote";
 import { AwardsStrip } from "@/components/awards-strip";
 import { GuidePrompt } from "@/components/guide-prompt";
 import { WhereIFilm } from "@/components/where-i-film";
-import { KnotRule } from "@/components/knot";
+import { EmblemRule } from "@/components/emblem";
 import { QuickAnswers } from "@/components/quick-answers";
 import { TeaserFeature } from "@/components/teaser-feature";
 
@@ -268,7 +268,7 @@ export default function Home() {
       <Testimonials />
 
       <section className="mx-auto max-w-3xl px-6 py-24">
-        <KnotRule className="mb-14" />
+        <EmblemRule className="mb-14" />
         <h2 className="text-center font-serif text-3xl text-[var(--khaki)]">
           Frequently asked questions
         </h2>

@@ -13,9 +13,9 @@ export function SiteFooter() {
           <img
             src="/images/logo.png"
             alt="House of Tattersall, wedding films"
-            width={1200}
-            height={376}
-            className="h-14 w-auto"
+            width={900}
+            height={1240}
+            className="h-24 w-auto"
           />
           <p className="mt-4">Denstone, Staffordshire, UK</p>
           <p className="mt-1 text-[var(--gold)]">

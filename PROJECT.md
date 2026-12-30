@@ -100,6 +100,23 @@ Getting these wrong across pages was a real problem once already. Check against 
   everything else within a week of that. Always word it as *expected*
   turnaround, never as a guarantee. Changed from 6-12 on 2 October 2026.
 
+## Logo
+
+Changed **30 December 2026** to "Tattersall logo 3", the solid capsule T
+monogram. The previous knot lockup is **retired**, and so is the knot as a
+motif. Do not reintroduce it.
+
+- `public/images/logo.png` black lockup, light backgrounds. Nav and footer.
+- `public/images/logo-on-dark.png` white lockup, dark backgrounds.
+- `public/images/emblem.png` / `emblem-white.png` the capsule alone, used as
+  the divider (`src/components/emblem.tsx`) and in the CTA band.
+- `src/app/icon.png`, `apple-icon.png`, `favicon.ico` built from the emblem.
+- `public/images/og-default.jpg` 1200x630 logo card for social sharing. Pages
+  still share their own photos; this is only a fallback asset.
+- The logo is **portrait**, about 0.73 wide to tall. It does not drop into a
+  horizontal slot. Size it by height.
+- The About page's "About the knot" section was **deleted**, not rewritten.
+
 ## Palette
 
 Six CSS variables at the top of `src/app/globals.css` drive everything:
